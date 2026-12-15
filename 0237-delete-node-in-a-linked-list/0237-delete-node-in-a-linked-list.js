@@ -11,6 +11,8 @@
  */
 var deleteNode = function(node) {
     node.val = node.next.val
-    node.next = node.next.next //point to value of next next
+    node.next = node.next.next //skip the next node(link to node after it)
 };
 
+//time comp: O(1),  no loop
+//space comp: O(1), only constant extra space
