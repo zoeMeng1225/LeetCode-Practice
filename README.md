@@ -6,6 +6,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0061-rotate-list) |
+| [0206-reverse-linked-list](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0237-delete-node-in-a-linked-list) |
 ## Math
 |  |
@@ -21,6 +22,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0002-add-two-numbers) |
+| [0206-reverse-linked-list](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0206-reverse-linked-list) |
 ## Array
 |  |
 | ------- |
