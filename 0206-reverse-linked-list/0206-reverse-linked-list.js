@@ -10,6 +10,7 @@
  * @return {ListNode}
  */
 var reverseList = function(head) {
+    console.log(head)
    //Double points 
    let p1 = head;
    let p2 = null
@@ -19,6 +20,8 @@ var reverseList = function(head) {
     p2 = p1;
     p1 = temp
    }
-   console.log(p2)
    return p2
 };
+
+//time comp: O(n)
+//space comp: O(1)
