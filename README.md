@@ -148,6 +148,7 @@
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0380-insert-delete-getrandom-o1) |
+| [0933-number-of-recent-calls](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0933-number-of-recent-calls) |
 ## Randomized
 |  |
 | ------- |
@@ -213,4 +214,12 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0020-valid-parentheses) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
