@@ -7,6 +7,7 @@
 | [0002-add-two-numbers](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0141-linked-list-cycle](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0237-delete-node-in-a-linked-list) |
 ## Math
@@ -54,6 +55,7 @@
 | [0049-group-anagrams](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0133-clone-graph) |
+| [0141-linked-list-cycle](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
 | [0290-word-pattern](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0380-insert-delete-getrandom-o1) |
@@ -127,6 +129,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0189-rotate-array) |
 ## Greedy
@@ -226,4 +229,8 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0933-number-of-recent-calls) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
