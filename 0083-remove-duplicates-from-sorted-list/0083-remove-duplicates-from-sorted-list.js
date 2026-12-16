@@ -21,5 +21,5 @@ var deleteDuplicates = function(head) {
     return head
 };
 
-//Time comp: O(n), while loop
-//
+//Time comp: O(n), while loop, each node is visited at most once
+//space: O(1) only one pointer, no extra structure
