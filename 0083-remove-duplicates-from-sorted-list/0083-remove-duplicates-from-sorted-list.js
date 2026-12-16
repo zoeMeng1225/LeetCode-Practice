@@ -13,11 +13,13 @@ var deleteDuplicates = function(head) {
     let p = head;
     while(p && p.next){
         if(p.val === p.next.val){
-            p.next = p.next.next
+            p.next = p.next.next //remove the duplicate, stay to check the next next
         }else{
-              p = p.next
+              p = p.next //if two value not equal, then move forward
         }
     }
-
     return head
 };
+
+//Time comp: O(n), while loop
+//
