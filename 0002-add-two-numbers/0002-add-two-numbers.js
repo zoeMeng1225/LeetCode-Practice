@@ -11,27 +11,33 @@
  * @return {ListNode}
  */
 var addTwoNumbers = function(l1, l2) {
-    //create a new node for store the result;
-    const l3 = new ListNode(0);
-    let p1 = l1; //point head of l1
-    let p2 = l2; //point head of l2
-    let p3 = l3; //the point for new listnode 
-    let carry = 0;//进位
+    //create a new node for store the result 
+    let l3 = new ListNode(0);
+    //declear two varibles for l1, l2 and l3 as points
+    let p1 = l1;
+    let p2 = l2;
+    let p3 = l3;
+    let carry = 0; 
+    //loop through l1 and l2
     while(p1 || p2){
-        //check if p1 or p2 is null(less digital than another, 两个linkedlist有可能不是一样的digital)
-        const v1 = p1 ? p1.val : 0;
+        //the part for handle addition of each digital
+        //find the current value for l1 and l2
+        //consider if l1 or l2 either shorter, if current digial no a number, just return 0
+        const v1 = p1 ? p1.val: 0;
         const v2 = p2 ? p2.val : 0;
-        const sum = v1+ v2+ carry;
-        carry = Math.floor(sum / 10);//十位上的数
-        p3.next = new ListNode(sum % 10) //个位数追加， mod获得的余数
-        //往后面挪一位，要继续处理下一位
+        let sum = v1 + v2 + carry;
+        carry = Math.floor(sum/ 10); //for decade place
+        //for one place
+        p3.next = new ListNode(sum % 10)
+
+        //after made addition, just move next node
         if(p1) p1 = p1.next;
         if(p2) p2 = p2.next;
-        p3 = p3.next
+        p3 = p3.next;
     }
-    if(carry) p3.next = new ListNode(carry)
-    return l3.next
-};
 
-//time comp: O(n) loop了l1,l2的长度的较大值
-//space comp:  O(n) 开了两个new ListNode
+    //check if the there are one carry left, check if carry 0 or 1
+    if(carry) p3.next = new ListNode(carry)
+    return l3.next;
+    
+};
