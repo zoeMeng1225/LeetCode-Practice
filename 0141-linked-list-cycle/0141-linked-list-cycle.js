@@ -22,3 +22,6 @@ var hasCycle = function(head) {
     }
     return false
 };
+
+//time comp: O(n) while loop;
+//space comp: O(1) no extra space
