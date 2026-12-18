@@ -43,6 +43,7 @@
 | [0274-h-index](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0274-h-index) |
 | [0300-longest-increasing-subsequence](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0380-insert-delete-getrandom-o1](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0380-insert-delete-getrandom-o1) |
 | [0560-subarray-sum-equals-k](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
 ## Hash Table
@@ -58,6 +59,7 @@
 | [0141-linked-list-cycle](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
 | [0290-word-pattern](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0380-insert-delete-getrandom-o1](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0380-insert-delete-getrandom-o1) |
 | [0424-longest-repeating-character-replacement](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
@@ -90,6 +92,7 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0300-longest-increasing-subsequence) |
+| [0349-intersection-of-two-arrays](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -132,6 +135,7 @@
 | [0141-linked-list-cycle](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0189-rotate-array) |
+| [0349-intersection-of-two-arrays](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 ## Greedy
 |  |
 | ------- |
@@ -146,6 +150,7 @@
 | [0088-merge-sorted-array](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0088-merge-sorted-array) |
 | [0274-h-index](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 ## Counting Sort
 |  |
 | ------- |
