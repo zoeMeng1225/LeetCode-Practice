@@ -4,17 +4,15 @@
  * @return {number[]}
  */
 var twoSum = function(nums, target) {
-    const map = new Map();
-
-    for(let i = 0; i < nums.length; i++){
-        let num = nums[i]
-        let diff = target - nums[i];
-        if(map.has(diff)){
-            return [map.get(diff), i ]
-        }
-
-        map.set(num, i )
+    const map = new Map()
+    const result = []
+    for(let [index, num] of nums.entries()){
+       if(map.has(target-num)){
+        return [map.get(target-num), index]
+       }else{
+        map.set(num,index)
+       }
     }
 
-    return []
+    console.log(map)
 };
