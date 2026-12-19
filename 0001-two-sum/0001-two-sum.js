@@ -6,8 +6,9 @@
 var twoSum = function(nums, target) {
     const map = new Map()
     for(let [index, num] of nums.entries()){
-       if(map.has(target-num)){
-        return [map.get(target-num), index]
+        const n = target-num
+       if(map.has(n)){
+        return [map.get(n), index]
        }else{
         map.set(num,index)
        }
