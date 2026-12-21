@@ -2,19 +2,19 @@
  * @param {string} s
  * @return {number}
  */
+
+//sliding window
 var lengthOfLongestSubstring = function(s) {
-    const lastIndexPlus1 = new Map();
-    let l = 0, ans = 0;
+    let l = 0;
+    let result =0//记录最大窗口的长度的较大值
+    const map = new Map()
     for(let r = 0; r < s.length; r++){
-        const ch = s[r];
-        if(lastIndexPlus1.has(ch)){
-            //把左指针跳到重复字符上次位置的下一位（不回退）
-            l = Math.max(l, lastIndexPlus1.get(ch));
+        if(map.has(s[r]) && map.get(s[r]) >= l){
+            l = map.get(s[r]) + 1
         }
-
-        ans = Math.max(ans, r - l + 1);
-        lastIndexPlus1.set(ch, r+ 1);
+        //r-1+1: 当前窗口有几个字符, 输出结果
+        result = Math.max(result, r - l+ 1)
+        map.set(s[r], r)
     }
-
-    return ans;
+    return result
 };
