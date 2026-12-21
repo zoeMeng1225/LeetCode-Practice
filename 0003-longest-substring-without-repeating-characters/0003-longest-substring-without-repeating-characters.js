@@ -18,3 +18,7 @@ var lengthOfLongestSubstring = function(s) {
     }
     return result
 };
+
+//time comp: O(n), for loop for s array
+//space comp: O(min(n, k)), k is the charset size， n for s, charset is fixed, so the map size is bounded by 
+//contants. that's make it O(1)
