@@ -31,6 +31,6 @@ var minWindow = function(s, t) {
         }
         r++;
     }
-
     return result 
 };
+
