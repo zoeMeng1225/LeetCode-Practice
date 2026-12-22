@@ -14,7 +14,7 @@ var maxDepth = function(root) {
     let maxDep = 0;
     const dfs = (n,level) => {
         if(!n) return 
-        maxDep = Math.max(maxDep, level)
+        if(!n.left && !n.right) maxDep = Math.max(maxDep, level)
         dfs(n.left, level+1)
         dfs(n.right, level+1)
     }
