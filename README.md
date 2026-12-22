@@ -107,11 +107,13 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0133-clone-graph](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0133-clone-graph) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0133-clone-graph](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0133-clone-graph) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Graph Theory
@@ -122,11 +124,13 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Two Pointers
 |  |
