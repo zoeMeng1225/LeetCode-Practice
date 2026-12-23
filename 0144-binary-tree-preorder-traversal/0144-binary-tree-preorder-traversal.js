@@ -11,14 +11,14 @@
  * @return {number[]}
  */
 var preorderTraversal = function(root) {
-    const res = [];
-    const dfs = (n) => {
-        if(!n) return 
-        res.push(n.val)
-        dfs(n.left);
-        dfs(n.right)
+    if(!root) return []
+    const res = []
+    const stack = [root];
+    while(stack.length){
+        const n = stack.pop();
+        res.push(n.val);
+        if(n.right) stack.push(n.right);
+        if(n.left) stack.push(n.left);
     }
-
-    dfs(root)
-    return res;
+    return res
 };
