@@ -10,6 +10,7 @@
  * @param {TreeNode} root
  * @return {number[]}
  */
+ //dfs
 var inorderTraversal = function(root) {
     let res = []
     const dfs = (n) => {
