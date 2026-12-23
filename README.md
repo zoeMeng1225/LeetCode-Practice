@@ -111,6 +111,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0133-clone-graph](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -132,6 +133,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
@@ -141,6 +143,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Two Pointers
 |  |
@@ -240,6 +243,7 @@
 | [0020-valid-parentheses](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
