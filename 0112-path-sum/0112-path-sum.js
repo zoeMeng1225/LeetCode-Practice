@@ -13,16 +13,8 @@
  */
 var hasPathSum = function(root, targetSum) {
     if(!root) return false;
-    const dfs = (n, sum) => {
-       if(!n.left && !n.right) return sum === targetSum;
-         
-       const left = n.left ? dfs(n.left, sum + n.left.val): false
-       if(left) return true; //if the find out on the left
-       return n.right ? dfs(n.right, sum + n.right.val): false
-    }
+    if(!root.left && !root.right) return root.val === targetSum
 
-    return dfs(root, root.val)
+    const rest = targetSum - root.val;
+    return hasPathSum(root.left, rest) || hasPathSum(root.right, rest)
 };
-
-//time comp: O(n);
-//space comp: O(h)
