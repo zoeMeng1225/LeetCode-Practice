@@ -11,14 +11,18 @@
  * @return {number[]}
  */
 var postorderTraversal = function(root) {
+    if(!root) return [];
     let res = [];
-    const dfs = (n) => {
-        if(!n)return 
-        dfs(n.left)
-        dfs(n.right)
+    let stack = [root],out =[];
+    while(stack.length){
+        const n = stack.pop()
+        out.push(n);
+        if(n.left) stack.push(n.left);
+        if(n.right) stack.push(n.right);
+    }
+    while(out.length){
+        const n = out.pop();
         res.push(n.val)
     }
-
-    dfs(root)
     return res
 };
