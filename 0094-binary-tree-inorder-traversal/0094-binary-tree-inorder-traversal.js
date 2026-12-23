@@ -10,21 +10,16 @@
  * @param {TreeNode} root
  * @return {number[]}
  */
+ //dfs
 var inorderTraversal = function(root) {
-    let res = [];
-    const stack = [];
-    let p = root;
-    while(stack.length || p){
-        while(p){
-            stack.push(p);
-            p = p.left;
-        }
-        const n = stack.pop();
+    let res = []
+    const dfs = (n) => {
+        if(!n) return;
+        dfs(n.left)
         res.push(n.val)
-        p = n.right;
+        dfs(n.right)
     }
-    return res;
+    dfs(root)
+    return res
 };
 
-//time comp: O(n)
-//space comp: 
