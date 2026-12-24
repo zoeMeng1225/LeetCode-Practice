@@ -80,6 +80,7 @@
 | [0022-generate-parentheses](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0058-length-of-last-word) |
+| [0065-valid-number](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0065-valid-number) |
 | [0076-minimum-window-substring](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/zoeMeng1225/LeetCode-Practice/tree/master/0151-reverse-words-in-a-string) |
