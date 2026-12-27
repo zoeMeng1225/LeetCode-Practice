@@ -33,17 +33,17 @@ var pacificAtlantic = function(heights) {
         })
     }
 
-    //沿着海岸线，逆流而上
+   // start from the coastlines and walk upstream
     for(let r = 0; r< m; r++){
-        dfs(r, 0, PacFlow) //
-        dfs(r, n-1, AtlFlow) //遍历出最后几个格子
+        dfs(r, 0, PacFlow) // left edge touches the Pacific
+        dfs(r, n-1, AtlFlow) // right edge touches the Atlantic
     }
     for(let c= 0;c< n; c++){
-        dfs(0, c, PacFlow)
-        dfs(m- 1, c, AtlFlow)
+        dfs(0, c, PacFlow) //top edge touches the Pacific
+        dfs(m- 1, c, AtlFlow) // bottom edge touches the Atlantic
     }
 
-    //收集能流道两个大洋的坐标(遍历矩阵)
+    // collect cells that can reach both oceans
     const res = [];
     for(let r = 0; r < m; r++){
         for(let c = 0; c< n; c++){
@@ -55,3 +55,6 @@ var pacificAtlantic = function(heights) {
 
     return res
 };
+
+//time comp: O(m*n)
+//space: O(m*n)
